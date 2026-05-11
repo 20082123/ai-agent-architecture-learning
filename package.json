@@ -1,0 +1,20 @@
+{
+  "name": "ai-agent-architecture-learning",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress --host 127.0.0.1",
+    "build": "vitepress build",
+    "preview": "vitepress preview --host 127.0.0.1",
+    "check:examples": "tsc --noEmit -p tsconfig.examples.json"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "typescript": "^6.0.3",
+    "vitepress": "^1.6.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.1"
+  }
+}
